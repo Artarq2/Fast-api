@@ -1,0 +1,22 @@
+# Ambientes e segredos
+.env
+.env.*
+.venv/
+venv/
+
+# Cache e artefatos Python
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Arquivos exclusivos de desenvolvimento
+tests/
+requirements-dev.txt
+
+# Metadados que não pertencem à imagem
+.dockerignore
+Dockerfile

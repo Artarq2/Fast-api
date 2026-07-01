@@ -1,0 +1,16 @@
+{
+  "name": "fastapi-status-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FastAPI, Next.js e PostgreSQL em um único ambiente Docker",
+  "scripts": {
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down",
+    "dev:services": "docker compose up --build -d db backend",
+    "dev": "docker compose stop frontend && npm run dev:services && npm --prefix frontend run dev",
+    "logs": "docker compose logs -f backend frontend db"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
